@@ -255,6 +255,19 @@ The following screenshots demonstrate the main application interface.
 9. Load the catalog while online, turn off the network, and demonstrate the cached product data.
 10. Demonstrate the product share link. Test external deep-link launching only on a build where the native URL scheme is registered.
 
+## Project status
+
+- Flutter application implemented with Provider state management.
+- REST API integration with Fake Store API.
+- Local cart and theme persistence.
+- Product caching for offline access.
+- Demo checkout with form validation.
+- Android release APK successfully built and tested.
+- Static analysis completed without issues.
+- Automated test suite: 18 tests passed.
+
+This project is intended for educational purposes. It does not include real payment processing or production order management.
+
 ## Repository
 
 GitHub: [https://github.com/Zhibekaaaaass/ShopHub-Flutter](https://github.com/Zhibekaaaaass/ShopHub-Flutter)
