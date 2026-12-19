@@ -176,16 +176,16 @@ The test directory includes tests for product model parsing, API behavior, Provi
 ShopHub separates UI, application state, data models, and services:
 
 ```text
-UI screens and widgets
-        |
-        v
-     Providers
-      /    \
-     v      v
+User Interface
+      |
+      v
+   Providers
+   /      \
+  v        v
 ApiService  StorageService
-   |          |
-   v          +--> SharedPreferences
-Fake Store    +--> Secure Storage
+  |          |
+  v          +--> SharedPreferences
+Fake Store   +--> Secure Storage
 API
 ```
 
