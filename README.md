@@ -51,6 +51,7 @@ The Fake Store API supplies one image URL per product. ShopHub displays that ima
 
 ## Project structure
 
+
 ```text
 lib/
 ├── main.dart
@@ -87,6 +88,7 @@ assets/
 
 test/
 screenshots/
+
 ```
 
 ## Getting started
