@@ -216,22 +216,17 @@ Example Android intent filter (inside the main activity in `android/app/src/main
 ```
 
 ## Screenshots
+## Screenshots
 
-Add screenshots captured from the running application to the `screenshots/` directory. Suggested files:
+The following screenshots demonstrate the main application interface.
 
-| File | Screen |
+| Screenshot | Description |
 |---|---|
-| `catalog.png` | Product catalog |
-| `product-detail.png` | Product details |
-| `cart.png` | Shopping cart |
-| `checkout.png` | Checkout form |
-| `order-success.png` | Order confirmation |
-| `settings.png` | Settings |
-
-When screenshots are added, they can be displayed here:
-
-```markdown
-c:\Users\Zhibek Tangyt\Downloads\shophub\shophub\screenshots\photo_5273888135328771097_w.jpg c:\Users\Zhibek Tangyt\Downloads\shophub\shophub\screenshots\photo_5273888135328771098_w.jpg c:\Users\Zhibek Tangyt\Downloads\shophub\shophub\screenshots\photo_5273888135328771099_w.jpg c:\Users\Zhibek Tangyt\Downloads\shophub\shophub\screenshots\photo_5273888135328771100_w.jpg c:\Users\Zhibek Tangyt\Downloads\shophub\shophub\screenshots\photo_5273888135328771096_w.jpg
+| ![Screenshot 1](screenshots/photo_5273888135328771096_w.jpg) | Application screen |
+| ![Screenshot 2](screenshots/photo_5273888135328771097_w.jpg) | Application screen |
+| ![Screenshot 3](screenshots/photo_5273888135328771098_w.jpg) | Application screen |
+| ![Screenshot 4](screenshots/photo_5273888135328771099_w.jpg) | Application screen |
+| ![Screenshot 5](screenshots/photo_5273888135328771100_w.jpg) | Application screen |
 ```
 
 ## Demo flow
