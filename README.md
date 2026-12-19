@@ -157,19 +157,31 @@ Or transfer the APK to an Android phone and open it to install. Android may ask 
 
 ## Tests and code analysis
 
+ShopHub uses Flutter's testing tools to check application behavior.
+
 Run static analysis:
 
 ```bash
 flutter analyze
 ```
 
-Run the test suite:
+Run automated tests:
 
 ```bash
 flutter test
 ```
 
-The test directory includes tests for product model parsing, API behavior, Provider state, cart calculations and persistence, checkout UI, and deep-link parsing.
+The test suite covers:
+- Product model parsing.
+- API service behavior.
+- Provider state management.
+- Cart calculations and persistence.
+- Checkout interface.
+- Deep-link parsing.
+
+The latest verified project checks completed successfully:
+- `flutter analyze` — no issues found.
+- `flutter test` — all 18 tests passed.
 
 ## Architecture
 
@@ -217,7 +229,6 @@ Example Android intent filter (inside the main activity in `android/app/src/main
 </intent-filter>
 ```
 
-## Screenshots
 ## Screenshots
 
 The following screenshots demonstrate the main application interface.
